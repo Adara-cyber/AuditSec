@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plateforme AuditSec — simulez un audit de sécurité pour détecter et prioriser les vulnérabilités de votre application web.">
+    <title>Plateforme_Audit</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="index.html" class="navbar-brand" title="AuditSec">AuditSec</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Basculer la navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active" aria-current="page">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link">Connexion</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="rapport.html" class="nav-link">Rapport</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <!-- hero section -->
+     <section class="hero-carousel position-relative text-white text-center" aria-label="Héro — Présentation" style="overflow:hidden;width:100vw;height:450px;">
+        <div id="auditCarousel" class="carousel slide w-100 h-100 position-absolute top-0 start-0" data-bs-ride="carousel" style="z-index:0;width:100vw;height:450px;">
+            <div class="carousel-inner" style="height:450px;width:100vw;">
+                <div class="carousel-item active" style="height:450px;width:100vw;">
+                    <img src="./assets/secu1.jpeg" class="d-block w-100" alt="Sécurité web" style="height:450px;width:100vw;object-fit:cover;">
+                </div>
+                <div class="carousel-item" style="height:450px;width:100vw;">
+                    <img src="./assets/secu2.png" class="d-block w-100" alt="Statistiques" style="height:450px;width:100vw;object-fit:cover;">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#auditCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Précédent</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#auditCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Suivant</span>
+            </button>
+        </div>
+        <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100" style="background:rgba(60,30,100,0.55);z-index:1;width:100vw;height:450px;"></div>
+        <div class="container position-relative" style="z-index:2;height:450px;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <h1 class="display-4 fw-bold">Bienvenue sur AuditSec</h1>
+            <p class="lead">Simulez l'Audit de sécurité de votre application web et identifiez les vulérabilités</p>
+            <a href="register.html" class="btn btn-light btn-lg mt-3">Commencer un audit</a>
+        </div>
+     </section>
+
+     <!-- features section -->
+      <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">
+                Fonctionnalités
+            </h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <i class="bi bi-shield-lock-fill display-1 text-primary"></i>
+                    <h4 class="mt-3">Analyse de sécurité</h4>
+                    <p>Identifiez les vulnérabilités critiques et suivez leur niveau de gravité</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <i class="bi bi-trophy-fill display-1 text-primary"></i>
+                    <h4 class="mt-3">Score et statistiques</h4>
+                    <p>Obtenez un score global et visualisez les détails des failles détectées.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <i class="bi bi-file-earmark-text-fill display-1 text-primary"></i>
+                    <h4 class="mt-3">Rapports détaillés</h4>
+                    <p>Générez un rapport complet avec recommandations pour sécuriser votre application.</p>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- Appel a l'action -->
+       <section class="bg-light text-center py-5">
+        <div class="container">
+            <h2>Prêt à sécuriser votre application ?</h2>
+            <p class="mb-4">
+                Commencez votre audit maintenant et découvrez vos vulnérabilités.
+            </p>
+            <a href="login.html" class="btn btn-light btn-lg">Commencer</a>
+        </div>
+       </section>
+
+       <!-- Footer -->
+        <footer class="bg-dark text-white py-4" role="contentinfo">
+            <div class="container text-center">
+                <p>&copy; 2026 AuditSec. Tous droits réservés.</p>
+            </div>
+        </footer>
+
+        </main>
+
+        <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            var myCarousel = document.querySelector('#auditCarousel');
+            if(myCarousel) {
+                var carousel = new bootstrap.Carousel(myCarousel, {
+                    interval: 3500,
+                    ride: 'carousel'
+                });
+            }
+        </script>
+        <script src="js/script.js"></script>
+</body>
+</html>

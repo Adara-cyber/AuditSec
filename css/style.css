@@ -1,0 +1,186 @@
+/* ==== Palette personnalisée AuditSec ==== */
+:root {
+  --audit-bg-main: #e5eaf5;
+  --audit-card: #232f47;
+  --audit-accent: #3B82F6;
+  --audit-warning: #F59E0B;
+  --audit-danger: #EF4444;
+  --audit-text: #E2E8F0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--audit-bg-main) !important;
+  color: var(--audit-card) !important;
+}
+
+.dashboard-stats, .dashboard-card, .stat-card, .card.stats, .card.statistique {
+  background: #273656 !important;
+  color: var(--audit-text) !important;
+  border: none;
+}
+
+/* ==== Navbar ==== */
+.navbar-dark, .navbar, .navbar-collapse, .navbar-nav, .navbar-brand {
+  background: var(--audit-card) !important;
+  color: var(--audit-text) !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* ==== Hero Section ==== */
+.hero-carousel, .bg-primary {
+  background: var(--audit-card) !important;
+  color: var(--audit-text) !important;
+}
+
+.hero-overlay {
+  background: rgba(15,23,42,0.7) !important;
+}
+
+.bg-primary {
+    background: linear-gradient(90deg, #6c3bbf 60%, #198754 100%);
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+    position: relative;
+}
+
+.bg-primary::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(108,59,191,0.55);
+    z-index: 1;
+}
+
+.bg-primary .container {
+    position: relative;
+    z-index: 2;
+}
+
+.bg-primary h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.bg-primary p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* ==== Carousel ==== */
+.carousel-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* ==== Cards ==== */
+.card, .modal-content, .dropdown-menu {
+  background: var(--audit-card) !important;
+  color: var(--audit-text) !important;
+  border: none;
+}
+
+/* ==== Buttons ==== */
+.btn-primary {
+  background: var(--audit-accent) !important;
+  border-color: var(--audit-accent) !important;
+  color: #fff !important;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+}
+
+.btn-warning {
+  background: var(--audit-warning) !important;
+  border-color: var(--audit-warning) !important;
+  color: #fff !important;
+}
+
+.btn-danger {
+  background: var(--audit-danger) !important;
+  border-color: var(--audit-danger) !important;
+  color: #fff !important;
+}
+
+.btn-success {
+  background: var(--audit-accent) !important;
+  border-color: var(--audit-accent) !important;
+  color: #fff !important;
+}
+
+/* ==== Footer ==== */
+footer {
+  background: var(--audit-card) !important;
+  color: var(--audit-text) !important;
+}
+
+/* ==== Tableau dashboard ==== */
+.table, .table th, .table td {
+  background: var(--audit-card) !important;
+  color: var(--audit-text) !important;
+  border-color: #334155 !important;
+}
+
+/* ==== Badge ==== */
+.badge {
+  background: var(--audit-accent) !important;
+  color: #fff !important;
+}
+
+/* ==== Responsive Hero ==== */
+@media (max-width: 768px) {
+    .bg-primary h1 {
+        font-size: 2.2rem;
+    }
+    .bg-primary p {
+        font-size: 1.1rem;
+    }
+}
+
+/* Désactive les anciens backgrounds colorés Bootstrap */
+.bg-light, .bg-white, .bg-secondary, .bg-success, .bg-info, .bg-warning, .bg-danger {
+  background: var(--audit-card) !important;
+  color: var(--audit-text) !important;
+}
+
+/* Carousel images sans bordure */
+.carousel-item img {
+  border-radius: 0 !important;
+}
+
+.text-light, .form-label, .form-control::placeholder, .text-white, .navbar-nav .nav-link, .navbar-brand {
+  color: var(--audit-text) !important;
+}
+
+.form-control {
+  background: #111827 !important;
+  color: var(--audit-text) !important;
+  border: 1px solid #334155;
+}
+.form-control:focus {
+  border-color: var(--audit-accent);
+  box-shadow: 0 0 0 0.2rem rgba(59,130,246,.25);
+}
+
+::-webkit-input-placeholder { color: var(--audit-text) !important; }
+::-moz-placeholder { color: var(--audit-text) !important; }
+:-ms-input-placeholder { color: var(--audit-text) !important; }
+::placeholder { color: var(--audit-text) !important; }
+
+a, a:visited {
+  color: var(--audit-accent) !important;
+}
+a:hover {
+  color: #2563eb !important;
+}
